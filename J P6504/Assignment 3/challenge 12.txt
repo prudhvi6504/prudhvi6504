@@ -1,0 +1,31 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+// Structure definition
+struct Account {
+    int accNo;
+    char name[50];
+    float balance;
+};
+
+// Function declarations
+void createAccount();
+void deposit();
+void withdraw();
+void checkBalance();
+
+// Main menu
+int main() {
+    int choice;
+
+    do {
+        printf("\n===== BANKING SYSTEM =====\n");
+        printf("1. Create Account\n");
+        printf("2. Deposit Money\n");
+        printf("3. Withdraw Money\n");
+        printf("4. Check Balance\n");
+        printf("5. Exit\n");
+        printf("Enter your choice: ");
+        scanf("%d", &choice);
+
+        switch (choice) {

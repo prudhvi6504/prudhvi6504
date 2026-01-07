@@ -1,0 +1,36 @@
+#include <stdio.h>
+
+int main() {
+    float num1, num2, result;
+    char op;
+
+    // Take two numbers
+    printf("Enter first number: ");
+    scanf("%f", &num1);
+
+    printf("Enter second number: ");
+    scanf("%f", &num2);
+
+    // Take operator
+    printf("Enter operator (+, -, *, /): ");
+    scanf(" %c", &op);   // space before %c to handle newline
+
+    // Perform calculation using switch
+    switch (op) {
+        case '+':
+            result = num1 + num2;
+            printf("Result: %.2f\n", result);
+            break;
+
+        case '-':
+            result = num1 - num2;
+            printf("Result: %.2f\n", result);
+            break;
+
+        case '*':
+            result = num1 * num2;
+            printf("Result: %.2f\n", result);
+            break;
+
+        case '/':
+            if (num2 == 0) {

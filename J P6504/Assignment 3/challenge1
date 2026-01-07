@@ -1,0 +1,18 @@
+// Include standard input-output header file
+#include <stdio.h>
+
+// Main function where program execution starts
+int main() {
+
+    // Print the user's name on a new line
+    printf("Name: Bala Prakash\n");
+
+    // Print the user's age on a new line
+    printf("Age: 20\n");
+
+    // Print the user's country on a new line
+    printf("Country: India\n");
+
+    // Return 0 to indicate successful program execution
+    return 0;
+}

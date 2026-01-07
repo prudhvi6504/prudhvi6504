@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+// Function to swap numbers using pointers
+void swap(int *a, int *b) {
+    int temp;
+    temp = *a;
+    *a = *b;
+    *b = temp;
+}
+
+int main() {
+    int x, y;
+    int arr[5] = {10, 20, 30, 40, 50};
+    int *p;
+
+    // Input two number
